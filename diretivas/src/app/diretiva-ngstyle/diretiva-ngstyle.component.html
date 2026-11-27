@@ -1,0 +1,13 @@
+<h5>*ngStyle</h5>
+<button
+  (click)="favoritar()"
+  [ngStyle]="{
+    'color': (meuFavorito ? 'white' : 'black')
+  }"
+  [style.backgroundColor]="meuFavorito ? 'blue' : 'red'"
+  [style.fontWeight]="meuFavorito ? 'bold' : 'normal'"
+  [style.fontSize]="meuFavorito ? '14px' : '12px'"
+>
+  {{meuFavorito ? 'Desfavoritar' : 'Favoritar'}}
+  <i class="bi"  [ngClass]="{'bi-star-fill': meuFavorito, 'bi-star': !meuFavorito}"></i>
+</button>

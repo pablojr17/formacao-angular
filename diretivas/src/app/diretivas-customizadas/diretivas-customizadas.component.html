@@ -1,0 +1,23 @@
+<p fundoAmarelo>diretivas-customizadas works!</p>
+
+<p highlightMouse>
+  Texto com high-light quando passo o mouse
+</p>
+
+<p highlight [defaultColor]="'grey'" [highlightColor]="'orange'">
+  Texto com highlight com cores customizadas
+</p>
+
+<h1>Diretiva ng-else</h1>
+<div *ngIf="cursos.length > 0 && mostrarCursos">
+  Lista de cursos aqui
+</div>
+
+<div *ngIf="cursos.length == 0 && mostrarCursos">
+  Não existem cursos para serem listados.
+</div>
+
+<div [hidden]="mostrarCursos">
+  Alternativa ao ngIf é o hiddden
+</div>
+<button (click)="mostrarEsconder()" >Click</button>

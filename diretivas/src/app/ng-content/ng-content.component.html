@@ -1,0 +1,17 @@
+<!-- Exemplo simples -->
+<div class="container">
+  <header>Header</header>
+  <main>
+    <ng-content></ng-content>
+  </main>
+</div>
+
+<!-- Se quiser passar +1 ng-content, use o seletor -->
+<div class="container">
+  <header>
+    <ng-content select=".titulo"></ng-content>
+  </header>
+  <main>
+    <ng-content select=".main"></ng-content>
+  </main>
+</div>

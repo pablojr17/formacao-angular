@@ -1,0 +1,10 @@
+<h5>*ngClass</h5>
+
+<i
+ class="bi"
+ [class.bi-star]="!meuFavorito"
+ [class.bi-star-fill]="meuFavorito"
+ (click)="favoritar()"
+ ></i>
+
+<i class="bi" (click)="favoritar()" [ngClass]="{'bi-star-fill': meuFavorito, 'bi-star': !meuFavorito}"></i>
