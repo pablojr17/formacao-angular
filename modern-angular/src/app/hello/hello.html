@@ -1,0 +1,8 @@
+<h1>{{title}}</h1>
+<input [(ngModel)]="nome" />
+<button [disabled]="isDisabled" (click)="clickMe()">{{nome}}</button>
+<h1>{{ count() }}</h1>
+<h1>{{ doubleCount() }}</h1>
+<button (click)="incrementCount()">+</button>
+<button (click)="decrementCount()">-</button>
+<button (click)="reset()">Reset</button>
