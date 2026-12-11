@@ -1,0 +1,6 @@
+<h4>Livro: {{livro.titulo | uppercase | camelCase}}</h4>
+<p>Estrelas: {{livro.rating | number: '1.1-1' }}</p>
+<p>Paginas: {{livro.paginas | number}}</p>
+<p>Preço: {{livro.preco | currency: 'BRL'}}</p>
+<p>Data lançamento: {{livro.dataLancamento | date: 'dd/MMM/yyyy' }}</p>
+<a [href]="livro.url" target="_blank">Link</a>
